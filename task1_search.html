@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>ЛР6 — Задание 1: Поиск с AJAX</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+  <h1>Задание 1 — Поиск с ленивой загрузкой (AJAX)</h1>
+
+  <div class="filter-row">
+    <input type="search" id="searchInput" placeholder="Введите запрос...">
+    <select id="typeSelect">
+      <option value="nickname">nickname</option>
+      <option value="news">news</option>
+    </select>
+    <button id="searchBtn">Найти</button>
+  </div>
+
+  <div id="results"></div>
+  <div id="status" class="meta"></div>
+  <button id="loadMoreBtn" style="display:none; margin-top:12px;">Дозагрузить</button>
+</div>
+
+<script src="cookies.js"></script>
+<script src="js/task1.js"></script>
+</body>
+</html>

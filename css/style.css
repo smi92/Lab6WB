@@ -1,0 +1,69 @@
+* { box-sizing: border-box; }
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0; padding: 20px;
+  background: #f4f6f9; color: #222;
+}
+.container { max-width: 900px; margin: 0 auto; }
+h1 { font-size: 22px; margin-bottom: 16px; }
+
+input[type="text"], input[type="search"], select {
+  padding: 8px 12px; border: 1px solid #ccc; border-radius: 6px;
+  font-size: 14px; outline: none;
+}
+input:focus, select:focus { border-color: #4a90e2; }
+
+button {
+  padding: 8px 16px; border: none; border-radius: 6px;
+  background: #4a90e2; color: #fff; cursor: pointer; font-size: 14px;
+}
+button:hover { background: #357abd; }
+button:disabled { background: #b0c4de; cursor: default; }
+
+.list-item {
+  background: #fff; border-radius: 8px; padding: 12px 16px;
+  margin-bottom: 8px; box-shadow: 0 1px 3px rgba(0,0,0,.08);
+}
+.list-item .title { font-weight: 600; }
+.list-item .meta { color: #777; font-size: 13px; margin-top: 4px; }
+
+/* Модальное окно */
+.modal-backdrop {
+  position: fixed; inset: 0; background: rgba(0,0,0,.5);
+  display: none; align-items: center; justify-content: center; z-index: 1000;
+}
+.modal-backdrop.active { display: flex; }
+.modal {
+  background: #fff; border-radius: 10px; max-width: 640px; width: 90%;
+  max-height: 80vh; overflow-y: auto; padding: 24px;
+}
+.modal h2 { margin-top: 0; }
+.modal .close {
+  float: right; cursor: pointer; font-size: 22px; line-height: 1;
+  color: #888; background: none; padding: 0; border: none;
+}
+
+/* Пагинация */
+.pagination { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 12px; }
+.pagination button { background: #e1e8f0; color: #333; }
+.pagination button.active { background: #4a90e2; color: #fff; }
+
+/* Расписание */
+.day-grid { display: grid; gap: 8px; }
+.schedule-item {
+  background: #fff; border-left: 4px solid #4a90e2; border-radius: 8px;
+  padding: 12px 16px; cursor: pointer; transition: .2s;
+}
+.schedule-item:hover { box-shadow: 0 2px 8px rgba(0,0,0,.12); }
+.schedule-item .head { display: flex; justify-content: space-between; }
+.schedule-item .extra {
+  display: none; margin-top: 10px; padding-top: 10px;
+  border-top: 1px dashed #ddd; color: #555; font-size: 14px;
+}
+.schedule-item.open .extra { display: block; }
+.filter-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; }
+.filter-row input, .filter-row select { flex: 1; min-width: 140px; }
+.filter-row input.changed, .filter-row select.changed {
+  background: #d4f8d4; border-color: #4caf50;
+}
+.week-info { font-size: 15px; color: #555; margin-bottom: 14px; }

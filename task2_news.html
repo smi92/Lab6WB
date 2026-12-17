@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>ЛР6 — Задание 2: Новости</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+  <h1>Новости</h1>
+
+  <div class="filter-row">
+    <input type="search" id="newsSearch" placeholder="Поиск по тексту новостей...">
+  </div>
+
+  <div id="newsList"></div>
+
+  <div class="pagination" id="pagination"></div>
+</div>
+
+<!-- Модальное окно -->
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal">
+    <button class="close" id="modalClose">&times;</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script src="cookies.js"></script>
+<script src="js/task2.js"></script>
+</body>
+</html>

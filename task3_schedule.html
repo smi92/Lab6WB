@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>ЛР6 — Расписание</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+  <h1>Расписание занятий</h1>
+
+  <div class="week-info" id="weekInfo"></div>
+
+  <div class="filter-row">
+    <input type="text" id="fSubject" placeholder="Предмет">
+    <input type="text" id="fCourse" placeholder="Курс">
+    <input type="text" id="fGroup" placeholder="Группа">
+    <select id="fDay">
+      <option value="">Все дни</option>
+      <option>Понедельник</option>
+      <option>Вторник</option>
+      <option>Среда</option>
+      <option>Четверг</option>
+      <option>Пятница</option>
+      <option>Суббота</option>
+    </select>
+  </div>
+
+  <div class="day-grid" id="scheduleList"></div>
+</div>
+
+<script src="cookies.js"></script>
+<script src="js/task3.js"></script>
+</body>
+</html>
